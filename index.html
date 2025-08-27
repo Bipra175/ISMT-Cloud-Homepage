@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ISMT Cloud Migration</title>
+  <style>
+    body { 
+      font-family: "Segoe UI", Tahoma, sans-serif; 
+      background: #f9fafb; 
+      color: #333; 
+      margin: 0; 
+      overflow: hidden; 
+    }
+
+    header {
+      background: #84b2d8;
+      padding: 6px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 16px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    }
+    header h1 { font-size: 16px; color: #2563eb; margin: 0; }
+    nav a { margin-left: 12px; color: black; text-decoration: none; font-size: 13px; }
+    nav a:hover { color: #2563eb; }
+
+    .container {
+      display: grid;
+      grid-template-rows: 1fr 0.7fr 0.7fr auto auto;
+      height: calc(100vh - 80px); 
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px; 
+      padding: 15px 6%;
+      background:#eaf2ff;
+    }
+    .hero div { flex: 1; }
+    .hero h2 { font-size: 20px; margin-bottom: 6px; color: #1e3a8a; }
+    .hero p { font-size: 12px; margin-bottom: 8px; }
+    .hero img {
+      max-width: 200px;   
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      display: block;
+      margin: auto;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 5px 10px;
+      font-size: 12px;
+      background: linear-gradient(to right, #2563eb, #9333ea);
+      color:#fff; border-radius: 6px; text-decoration: none;
+    }
+
+    section {
+      padding: 8px 6%;
+      text-align: center;
+    }
+    section h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+      color: #2563eb;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 8px;
+    }
+    .card {
+      background: #fff;
+      padding: 8px;
+      border-radius: 10px;
+      font-size: 11px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .icon { font-size: 18px; margin-bottom: 3px; }
+
+    .contact {
+      background: #f1f5f9;
+      padding: 6px;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    footer {
+      background: #84b2d8;
+      padding: 6px;
+      font-size: 12px;
+      text-align: center;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>☁️ ISMT Cloud</h1>
+    <nav>
+      <a href="#Home">Home</a>
+      <a href="#About Us">About Us</a>
+      <a href="#overview">Overview</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#tasks">Tasks</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <section class="hero" id="overview">
+      <div>
+        <h2>Welcome to ISMT Cloud</h2>
+        <p>ISMT College is migrating from on-premises servers to a modern cloud platform. This ensures a <b style="color:#2563eb;">secure</b>, <b style="color:#2563eb;">scalable</b>, and <b style="color:#2563eb;">reliable</b> solution using AWS and Azure.</p>
+        <a href="#tasks" class="btn">Explore Plan</a>
+      </div>
+      <div>
+        <img src="image.jpeg" alt="ISMT College">
+      </div>
+    </section>
+
+    <section id="architecture">
+      <h3>Proposed Cloud Architecture</h3>
+      <div class="cards">
+        <div class="card"><div class="icon">📐</div><b>Three-Tier VPC</b><p>Web, App, and DB tiers.</p></div>
+        <div class="card"><div class="icon">🛡️</div><b>Security</b><p>IAM, NAT, and NSGs.</p></div>
+        <div class="card"><div class="icon">⚙️</div><b>Scalability</b><p>Auto Scaling & LB.</p></div>
+      </div>
+    </section>
+
+    <section id="tasks">
+      <h3>Key Migration Tasks</h3>
+      <div class="cards">
+        <div class="card"><div class="icon">☁️</div><b>Build VPC</b><p>3-tier VPC setup.</p></div>
+        <div class="card"><div class="icon">🌐</div><b>NAT Gateway</b><p>Private subnet access.</p></div>
+        <div class="card"><div class="icon">🔒</div><b>Security Groups</b><p>Traffic rules.</p></div>
+        <div class="card"><div class="icon">📊</div><b>Auto Scaling</b><p>HA & cost-efficiency.</p></div>
+        <div class="card"><div class="icon">⚖️</div><b>Load Balancer</b><p>Traffic distribution.</p></div>
+      </div>
+    </section>
+
+    <div class="contact">
+      📧 Email: info@ismt.edu.np | ☎️ Phone: +977-1-1234567 | 🌍 Kathmandu, Nepal
+    </div>
+
+    <footer>© 2025 Cloud Pulse Pvt. Ltd. | Kathmandu, Nepal</footer>
+  </div>
+</body>
+</html>
